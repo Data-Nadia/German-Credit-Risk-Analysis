@@ -1,1 +1,1 @@
-# Berka-Banking-Analytics
+# German-Credit-Risk-Analysis
