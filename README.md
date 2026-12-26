@@ -69,7 +69,7 @@ The project focuses on exploratory and descriptive analysis rather than predicti
 ![image alt]()
 
 ### Credit Amount by Risk
-![image alt](Credit Risk Analysis](images/boxplot.png)](https://github.com/Data-Nadia/German-Credit-Risk-Analysis/blob/9d300d2a2134c31babc92f7c4e72397fc321d922/IMG_8052.PNG)
+![image alt](https://github.com/Data-Nadia/German-Credit-Risk-Analysis/blob/9d300d2a2134c31babc92f7c4e72397fc321d922/IMG_8052.PNG)
 
 
 
