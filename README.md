@@ -69,20 +69,3 @@ The project focuses on exploratory and descriptive analysis rather than predicti
 ![image alt](https://github.com/Data-Nadia/German-Credit-Risk-Analysis/blob/e0a907dfe5e42f4135ee441c68a5c1010b4a1a13/IMG_8051.PNG)
 ### Credit Amount by Risk
 ![image alt](https://github.com/Data-Nadia/German-Credit-Risk-Analysis/blob/9da26436b0117b97328936cbb0e4bcfb090074f7/IMG_8052.PNG)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Dataset:
-https://www.kaggle.com/datasets/kabure/german-credit-data-with-risk
