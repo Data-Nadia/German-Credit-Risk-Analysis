@@ -63,13 +63,13 @@ The project focuses on exploratory and descriptive analysis rather than predicti
 ## 🔗 ## 📈 Data Visualizations
 
 ### Credit Amount Distribution
-![Credit Amount Distribution](images/histogram.png)
+![image alt]()
 
 ### Credit Amount vs. Loan Duration
-![Correlation Analysis](images/scatter_plot.png)
+![image alt]()
 
 ### Credit Amount by Risk
-![Credit Risk Analysis](images/boxplot.png)
+![image alt](Credit Risk Analysis](images/boxplot.png)](https://github.com/Data-Nadia/German-Credit-Risk-Analysis/blob/9d300d2a2134c31babc92f7c4e72397fc321d922/IMG_8052.PNG)
 
 
 
