@@ -60,13 +60,14 @@ The analysis provides a foundation for understanding customer borrowing behavior
 
 The project focuses on exploratory and descriptive analysis rather than predictive modeling. Correlation does not imply causation.
 
-## 🔗 ## 📈 Data Visualizations
+## 📊 Sample Visuals
+Here are some example plots generated from the analysis:
 
-### Credit Amount Distribution
+*Credit Amount Distribution*
 ![image alt](https://github.com/Data-Nadia/German-Credit-Risk-Analysis/blob/e6a1b2a0c5adcaad359e894f087043adf56a573f/IMG_8050.PNG)
 
-### Credit Amount vs. Loan Duration
+*Credit Amount vs. Loan Duration*
 ![image alt](https://github.com/Data-Nadia/German-Credit-Risk-Analysis/blob/e0a907dfe5e42f4135ee441c68a5c1010b4a1a13/IMG_8051.PNG)
 
-### Credit Amount by Risk
+*Credit Amount by Risk*
 ![image alt](https://github.com/Data-Nadia/German-Credit-Risk-Analysis/blob/9da26436b0117b97328936cbb0e4bcfb090074f7/IMG_8052.PNG)
